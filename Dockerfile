@@ -4,7 +4,7 @@
 # .devcontainer/compose.yaml builds and runs it.
 # x86-64 only: the tool downloads are x86-64 builds. Apple Silicon runs it
 # under emulation.
-FROM --platform=linux/amd64 mcr.microsoft.com/devcontainers/base:3.0.12-ubuntu24.04
+FROM --platform=linux/amd64 mcr.microsoft.com/devcontainers/base:3.0.14-ubuntu24.04
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends curl unzip zip xz-utils libfontconfig1 make \
